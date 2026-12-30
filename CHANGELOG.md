@@ -3,6 +3,12 @@
 This file records the public release history. Detailed implementation evidence
 lives in Git history and the offline test suite.
 
+## 0.7.24 — 2026-12-29
+
+- Fixed **Fill this page** so it fills the Notre-Dame page while retaining the
+  temporary details in the popup for reuse. Only **Clear temporary details**
+  clears the popup and session copy.
+
 ## 0.7.23 — 2026-09-18
 
 - Added isolated local availability scenarios and one-time availability alerts.

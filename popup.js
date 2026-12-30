@@ -769,7 +769,6 @@ $("fillPersonalDetails").addEventListener("click", async () => {
   if (tab?.id) {
     try {
       await chrome.tabs.sendMessage(tab.id, { type: "FILL_PERSONAL_DETAILS" });
-      personalFieldIds.forEach(id => { $(id).value = ""; });
     } catch (_) {}
   }
 });
